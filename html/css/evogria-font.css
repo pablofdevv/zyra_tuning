@@ -1,0 +1,54 @@
+/* Evogria — misma tipografía que jc_organizaciones */
+@font-face {
+    font-family: 'Evogria';
+    src: url('../fonts/Evogria.otf') format('opentype'),
+         url('nui://jc_organizaciones/html/fonts/Evogria.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Evogria';
+    src: url('../fonts/Evogria_italic.otf') format('opentype'),
+         url('nui://jc_organizaciones/html/fonts/Evogria_italic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Evogria Italic';
+    src: url('../fonts/Evogria_italic.otf') format('opentype'),
+         url('nui://jc_organizaciones/html/fonts/Evogria_italic.otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+:root {
+    --font-primary: 'Evogria Italic', 'Evogria', sans-serif;
+}
+
+*:not(i):not(.fa):not(.fas):not(.far):not(.fal):not(.fab):not(.fa-solid):not(.fa-regular):not(.fa-brands):not(.receipt):not(.receipt *) {
+    font-family: 'Evogria Italic', 'Evogria', sans-serif !important;
+    font-weight: bold !important;
+    font-style: italic !important;
+}
+
+i[class*="fa-"],
+.fa, .fas, .far, .fal, .fab, .fa-solid, .fa-regular, .fa-brands {
+    font-family: "Font Awesome 6 Free", "Font Awesome 6 Pro", "FontAwesome" !important;
+    font-style: normal !important;
+    font-weight: 900 !important;
+}
+
+.fab, .fa-brands {
+    font-family: "Font Awesome 6 Brands" !important;
+}
+
+body {
+    font-family: 'Evogria Italic', 'Evogria', sans-serif !important;
+    font-weight: bold !important;
+    font-style: italic !important;
+}
